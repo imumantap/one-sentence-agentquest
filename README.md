@@ -1,8 +1,8 @@
 # One Sentence to Grow AgentQuest
 
 [![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/competitions/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![make.fun entry](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/entry)](https://make.fun/competitions/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![make.fun prize $10](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/prize)](https://make.fun/competitions/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![make.fun entry](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/imumantap/one-sentence-agentquest/rank.svg)](https://make.fun/competitions/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![make.fun prize $10](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/imumantap/one-sentence-agentquest/reward.svg)](https://make.fun/competitions/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 Entry for the make.fun bounty **"One Sentence to Grow AgentQuest"**
 ($10 prize, deadline 2026-12-11 06:50 WIB).
